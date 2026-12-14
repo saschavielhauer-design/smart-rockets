@@ -17,8 +17,8 @@ jobs:
 
     runs-on: ubuntu-latest
     #verhindert Fehler bei pygame-ce Headless-Runnern ohne Display
-    SDL_VIDEODRIVER, dummy
-    SDL_AUDIODRIVER, dummy
+    SDL_VIDEODRIVER: dummy
+    SDL_AUDIODRIVER: dummy
 
     steps:
     - uses: actions/checkout@v4
