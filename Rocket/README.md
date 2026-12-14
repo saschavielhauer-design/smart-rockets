@@ -76,19 +76,6 @@ stehen in `configs/gates.toml`. Beim Promoten entstehen ein HTML-Report und eine
 (`ci/check_deps.py` verbietet torch, sklearn, NEAT u. a.), `ruff`, `mypy --strict`, `pytest` (Unit-,
 Hypothesis-Property-Tests, Operator-Benchmarks auf Sphere/Rastrigin, Determinismus-Hash) und ein Smoke-Training.
 
-## Projektstruktur
-
-```
-src/projekte/
-  sim/       Physik (numpy-vektorisiert), Level, Generator, Validator, Punktewertung
-  planning/  Belegungsraster, A*, Distanzfeld, Fortschritt
-  agents/    Flugplan-, Autopilot- und Mensch-Agent
-  ga/        Schema, Operatoren, Selektion, Inseln, Novelty, MAP-Elites, Engine, Baselines
-  mlops/     Config, Tracker, Manifest, Statistik, Gates, Registry, Report, Pipeline
-  game/      pygame-Anwendung, Szenen, Render, HUD, Assets, Trainings-Viewer
-configs/  levels/  assets/  models/  ci/  tests/
-```
-
 ## Assets
 
 Alle Bilder und Töne sind selbst erzeugt und CC0 – siehe [ASSETS.md](ASSETS.md).
