@@ -32,7 +32,7 @@ jobs:
         enable-cache: true
 
     - name: Install dependencies
-      run: uv sync --lockedt
+      run: uv sync --locked
       
     - name: Lint & format check (Ruff)
       run: |
