@@ -1,0 +1,8 @@
+# Quality Gates für die Promotion in die Registry (Schwellwerte sind Vorschläge, siehe README)
+[autopilot]
+min_landing_rate_test = 0.55
+min_median_score_test = 900
+require_benchmark = true
+
+[flightplan]
+require_level_solved = true

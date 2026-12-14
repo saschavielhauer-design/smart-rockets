@@ -1,0 +1,21 @@
+# Typ A: Flugplan, trainiert pro Level (Didaktik: Schwarm ertastet den Weg)
+[run]
+genome_type = "flightplan"
+seed = 0
+generations = 250
+level = "levels/campaign/01_erster_flug.toml"
+checkpoint_every = 20
+
+[ga]
+n_islands = 4
+island_size = 40
+crossover = "segment"
+mutation_rate = 0.06
+init = "flightplan_hover"
+horizon_start = 20
+horizon_grow_every = 20
+horizon_step = 10
+elite = 2
+migration_interval = 10
+map_elites = true
+stagnation_window = 25

@@ -1,0 +1,32 @@
+{
+  "run_id": "flightplan-l1",
+  "config_digest": "6e7df5e18697",
+  "seed": 0,
+  "git_commit": "unknown",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "level_sets": {
+    "train": [
+      0,
+      1000
+    ],
+    "validation": [
+      1000,
+      1200
+    ],
+    "test": [
+      2000,
+      2200
+    ]
+  },
+  "level_set_hash": "37c283e659a2",
+  "created": "2026-12-14T03:52:40",
+  "genome_type": "flightplan",
+  "algorithm": "ga",
+  "result_hash": "06d42de155c1bed6d4dd7ec7f4448c041a46ca7210f4e5395a1b1c24756c6638",
+  "generations": 250,
+  "best_fitness": 1700.690033368161,
+  "evaluations": 40000,
+  "seconds": 28.3
+}

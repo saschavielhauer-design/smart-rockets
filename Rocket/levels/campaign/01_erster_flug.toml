@@ -1,0 +1,11 @@
+name = "1 Erster Flug"
+start = [110, 120]
+par_time = 14.0
+time_limit = 50.0
+walls = [[[0,600],[1000,600],[1000,640],[0,640]]]
+capsules = [{ x = 420, y = 360, r = 12 }]
+[platform]
+x = 740
+y = 588
+w = 110
+h = 12

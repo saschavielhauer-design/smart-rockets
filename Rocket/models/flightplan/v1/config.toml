@@ -1,0 +1,53 @@
+[run]
+genome_type = "flightplan"
+seed = 0
+generations = 250
+level = "levels/campaign/01_erster_flug.toml"
+levels_per_gen = 6
+lam = 0.3
+curriculum_start = 0.25
+curriculum_step = 0.1
+curriculum_threshold = 0.5
+workers = 2
+checkpoint_every = 20
+algorithm = "ga"
+
+[ga]
+n_islands = 4
+island_size = 40
+selection = "tournament"
+tournament_k = 3
+crossover = "segment"
+crossover_prob = 0.9
+sbx_eta = 15.0
+mutation = "polynomial"
+mutation_rate = 0.06
+mutation_eta = 20.0
+self_adaptive = true
+elite = 2
+migration_interval = 10
+migration_count = 2
+island_mutation_scales = [
+    0.6,
+    1.0,
+    1.4,
+    2.0,
+]
+fitness_sharing = false
+share_radius = 0.15
+novelty_weight = 0.0
+novelty_k = 8
+novelty_archive_add = 3
+map_elites = true
+map_bins = 10
+map_inject = 2
+map_inject_interval = 5
+memetic_top = 0
+memetic_steps = 2
+stagnation_window = 25
+restart_fraction = 0.7
+restart_mutation_scale = 3.0
+init = "flightplan_hover"
+horizon_start = 20
+horizon_grow_every = 20
+horizon_step = 10

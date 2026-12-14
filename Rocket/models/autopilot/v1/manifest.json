@@ -1,0 +1,38 @@
+{
+  "run_id": "autopilot-main",
+  "config_digest": "762c7a004cac",
+  "seed": 0,
+  "git_commit": "unknown",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "level_sets": {
+    "train": [
+      0,
+      1000
+    ],
+    "validation": [
+      1000,
+      1200
+    ],
+    "test": [
+      2000,
+      2200
+    ]
+  },
+  "level_set_hash": "37c283e659a2",
+  "created": "2026-12-14T03:09:51",
+  "genome_type": "autopilot",
+  "algorithm": "ga",
+  "result_hash": "0e94ec95a3a68f21209aae261a114246ac1f88bf575db31d2e1ee66234bd3607",
+  "generations": 120,
+  "best_fitness": 1702.9373160451762,
+  "champion_candidates": 16,
+  "champion_pick": 8,
+  "champion_selection": {
+    "landing_rate": 0.95,
+    "mean_score": 1350.625
+  },
+  "evaluations": 19200,
+  "seconds": 513.7
+}

@@ -1,0 +1,25 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.13"]
+    env:
+      SDL_VIDEODRIVER: dummy
+      SDL_AUDIODRIVER: dummy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --python ${{ matrix.python }} --group dev
+      - name: Abhängigkeits-Blocklist
+        run: uv run python ci/check_deps.py
+      - name: Lint
+        run: uv run ruff check src tests ci
+      - name: Typen
+        run: uv run mypy src
+      - name: Tests
+        run: uv run pytest -q
+      - name: Smoke-Training (Typ B, 2 Generationen)
+        run: uv run projekte train --config configs/train_autopilot.toml --generations 2 --workers 1 --run-id ci-smoke

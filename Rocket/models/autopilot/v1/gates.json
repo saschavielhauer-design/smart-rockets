@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Landequote Test-Set",
+    "passed": true,
+    "detail": "93.5% (Schwelle ≥ 55%)"
+  },
+  {
+    "name": "Median-Score Test-Set",
+    "passed": true,
+    "detail": "1345 (Schwelle ≥ 900)"
+  },
+  {
+    "name": "Kein Rückschritt",
+    "passed": true,
+    "detail": "kein früherer Champion vorhanden"
+  },
+  {
+    "name": "Nicht schlechter als random",
+    "passed": true,
+    "detail": "Δ Median GA−random 19.000 [-47.500, 37.500] über 3 Seeds: nicht unterscheidbar"
+  },
+  {
+    "name": "Nicht schlechter als simple_ga",
+    "passed": true,
+    "detail": "Δ Median GA−simple_ga -18.500 [-88.000, 52.000] über 3 Seeds: nicht unterscheidbar"
+  }
+]
