@@ -3,7 +3,7 @@ name = "projekte"
 version = "0.1.0"
 description = "Smart Rockets: ein Computergegner aus genetischen Algorithmen"
 readme = "README.md"
-requires-python = ">=3.13,<3.15"
+requires-python = ">=3.14,<3.15"
 dependencies = [
     "pygame-ce>=2.5.2",
     "numpy>=2.1",
