@@ -16,6 +16,8 @@ jobs:
   build:
 
     runs-on: ubuntu-latest
+
+    env:
     #verhindert Fehler bei pygame-ce Headless-Runnern ohne Display
     SDL_VIDEODRIVER: dummy
     SDL_AUDIODRIVER: dummy
